@@ -4,12 +4,12 @@
 
 | Theme | Primary | Category | Live preview |
 |---|---|---|---|
-| `synthwave_pulse` | `c8e967` | synthwave | [preview](https://cybercore-tech.github.io/cybercore/#synthwave_pulse) |
-| `cyberdyne_omega` | `7df9ff` | cyberdyne | [preview](https://cybercore-tech.github.io/cybercore/#cyberdyne_omega) |
-| `neon_noir` | `bc13fe` | synthwave | [preview](https://cybercore-tech.github.io/cybercore/#neon_noir) |
-| `retro_futurist` | `ff6b35` | dystopian | [preview](https://cybercore-tech.github.io/cybercore/#retro_futurist) |
-| `midnight_sun` | `7df9ff` | neosynth | [preview](https://cybercore-tech.github.io/cybercore/#midnight_sun) |
-| `glitch_circuit` | `fd3e6a` | cyberpunk | [preview](https://cybercore-tech.github.io/cybercore/#glitch_circuit) |
+| `synthwave_pulse` | `c8e967` | synthwave | [preview](https://cybercoretech.github.io/cybercore/#synthwave_pulse) |
+| `cyberdyne_omega` | `7df9ff` | cyberdyne | [preview](https://cybercoretech.github.io/cybercore/#cyberdyne_omega) |
+| `neon_noir` | `bc13fe` | synthwave | [preview](https://cybercoretech.github.io/cybercore/#neon_noir) |
+| `retro_futurist` | `ff6b35` | dystopian | [preview](https://cybercoretech.github.io/cybercore/#retro_futurist) |
+| `midnight_sun` | `7df9ff` | neosynth | [preview](https://cybercoretech.github.io/cybercore/#midnight_sun) |
+| `glitch_circuit` | `fd3e6a` | cyberpunk | [preview](https://cybercoretech.github.io/cybercore/#glitch_circuit) |
 
 *…add a row for every theme (72 total). You can copy the theme name, primary colour and category from `schema/cybergrid.json` or from the folder names under `schema/themes/`.*
 
